@@ -1,0 +1,81 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  text-align:center;
+  overflow:hidden;
+  background: linear-gradient(135deg,#fff6ee,#ffe6f0,#fff0d9);
+}
+
+.page{
+  display:none;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.active{
+  display:flex;
+}
+
+.box{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  width:80%;
+  max-width:400px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.gif{
+  width:200px;
+  border-radius:15px;
+  margin:15px 0;
+}
+
+button{
+  padding:10px 20px;
+  margin:10px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  font-size:15px;
+  background:#ff4d6d;
+  color:white;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+}
+
+.no-btn{
+  background:#444;
+}
+
+/* HEARTS */
+.heart{
+  position:fixed;
+  font-size:20px;
+  animation:fly 3s linear forwards;
+}
+
+@keyframes fly{
+  0%{transform:translateY(0); opacity:1;}
+  100%{transform:translateY(-600px); opacity:0;}
+}
+
+/* RAIN */
+.rain{
+  position:fixed;
+  top:-10px;
+  width:2px;
+  height:20px;
+  background:lightblue;
+  animation:rainFall 2s linear infinite;
+}
+
+@keyframes rainFall{
+  0%{transform:translateY(0);}
+  100%{transform:translateY(100vh);}
+}
